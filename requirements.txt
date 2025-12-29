@@ -1,0 +1,86 @@
+annotated-types @ file:///C:/miniconda3/conda-bld/annotated-types_1761745026115/work
+anyio @ file:///C:/Users/dev-admin/buildout/croot/anyio_1761938850116/work
+asttokens @ file:///home/conda/feedstock_root/build_artifacts/asttokens_1763409923949/work
+Bottleneck @ file:///C:/miniconda3/conda-bld/bottleneck_1761938212172/work
+cachetools==6.2.4
+certifi==2025.11.12
+charset-normalizer==3.4.4
+colorama @ file:///home/conda/feedstock_root/build_artifacts/colorama_1733218098505/work
+comm @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_comm_1753453984/work
+contourpy @ file:///C:/miniconda3/conda-bld/contourpy_1763643941183/work
+cycler @ file:///C:/Users/task_176606795666152/croot/cycler_1766068071140/work
+debugpy @ file:///D:/bld/bld/rattler-build_debugpy_1765840833/work
+decorator @ file:///home/conda/feedstock_root/build_artifacts/decorator_1740384970518/work
+docstring_parser==0.17.0
+executing @ file:///home/conda/feedstock_root/build_artifacts/executing_1756729339227/work
+fastapi @ file:///C:/Users/dev-admin/buildout/croot/fastapi_1762558812701/work
+fonttools @ file:///C:/Users/dev-admin/buildout/croot/fonttools_1761940971547/work
+google-api-core==2.25.2
+google-auth==2.45.0
+google-cloud-aiplatform==1.71.1
+google-cloud-bigquery==3.39.0
+google-cloud-core==2.5.0
+google-cloud-resource-manager==1.15.0
+google-cloud-storage==2.19.0
+google-crc32c==1.8.0
+google-resumable-media==2.8.0
+googleapis-common-protos==1.72.0
+grpc-google-iam-v1==0.14.3
+grpcio==1.76.0
+grpcio-status==1.71.2
+idna @ file:///C:/Users/dev-admin/buildout/croot/idna_1762551230734/work
+ipykernel @ file:///D:/bld/bld/rattler-build_ipykernel_1761567966/work
+ipython @ file:///D:/bld/bld/rattler-build_ipython_1764766840/work
+ipython_pygments_lexers @ file:///home/conda/feedstock_root/build_artifacts/ipython_pygments_lexers_1737123620466/work
+jedi @ file:///home/conda/feedstock_root/build_artifacts/jedi_1733300866624/work
+jupyter_client @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_jupyter_client_1765375773/work
+jupyter_core @ file:///D:/bld/bld/rattler-build_jupyter_core_1760643889/work
+kiwisolver @ file:///C:/miniconda3/conda-bld/kiwisolver_1764159361484/work
+matplotlib==3.10.7
+matplotlib-inline @ file:///home/conda/feedstock_root/build_artifacts/matplotlib-inline_1761214490209/work
+mkl-service==2.5.2
+mkl_fft @ file:///C:/miniconda3/conda-bld/mkl_fft_1761592920453/work
+mkl_random @ file:///C:/miniconda3/conda-bld/mkl_random_1761593081220/work
+nest_asyncio @ file:///home/conda/feedstock_root/build_artifacts/nest-asyncio_1733325553580/work
+numexpr @ file:///C:/miniconda3/conda-bld/numexpr_1762165726164/work
+numpy @ file:///C:/miniconda3/conda-bld/numpy_and_numpy_base_1763980696655/work/dist/numpy-2.3.5-cp314-cp314-win_amd64.whl#sha256=76af5c26e1b6f0492c90dbb17276bd664bbde95b360641a0da098aef53933ec8
+packaging @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_packaging_1745345660/work
+pandas @ file:///C:/miniconda3/conda-bld/pandas_1762332435977/work/dist/pandas-2.3.3-cp314-cp314-win_amd64.whl#sha256=ac6b8c30836d425b7de9199ad67d79b5d4d36663122fd5a70d81bfc894c0da42
+parso @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_parso_1755974222/work
+pillow @ file:///C:/Users/dev-admin/buildout/croot/pillow_1762547797675/work
+platformdirs @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_platformdirs_1764950726/work
+prompt_toolkit @ file:///home/conda/feedstock_root/build_artifacts/prompt-toolkit_1756321756983/work
+proto-plus==1.27.0
+protobuf==5.29.5
+psutil @ file:///D:/bld/bld/rattler-build_psutil_1762092943/work
+pure_eval @ file:///home/conda/feedstock_root/build_artifacts/pure_eval_1733569405015/work
+pyasn1==0.6.1
+pyasn1_modules==0.4.2
+pydantic @ file:///C:/miniconda3/conda-bld/pydantic_1764083727998/work
+pydantic_core @ file:///C:/miniconda3/conda-bld/pydantic-core_1764009797134/work
+Pygments @ file:///home/conda/feedstock_root/build_artifacts/pygments_1750615794071/work
+pyparsing @ file:///C:/miniconda3/conda-bld/pyparsing_1763973805642/work
+PyQt6==6.9.1
+PyQt6_sip @ file:///C:/Users/dev-admin/buildout/croot/pyqt-split_1759966266962/work/pyqt_sip
+python-dateutil @ file:///C:/Users/dev-admin/buildout/croot/python-dateutil_1759954839763/work
+pytz @ file:///C:/Users/dev-admin/buildout/croot/pytz_1759958332927/work
+pywin32 @ file:///D:/bld/bld/rattler-build_pywin32_1756487145/work
+pyzmq @ file:///D:/bld/bld/rattler-build_pyzmq_1757387025/work
+requests==2.32.5
+rsa==4.9.1
+seaborn @ file:///C:/Users/dev-admin/buildout/croot/seaborn_1762566511451/work
+setuptools==80.9.0
+shapely==2.1.2
+sip @ file:///C:/Users/dev-admin/buildout/croot/sip_1761943990339/work
+six @ file:///C:/Users/dev-admin/buildout/croot/six_1759954493303/work
+sniffio @ file:///C:/miniconda3/conda-bld/sniffio_1764329214965/work
+stack_data @ file:///home/conda/feedstock_root/build_artifacts/stack_data_1733569443808/work
+starlette @ file:///C:/Users/dev-admin/buildout/croot/starlette-recipe_1761957799038/work
+tornado @ file:///D:/bld/tornado_1765836441652/work
+traitlets @ file:///home/conda/feedstock_root/build_artifacts/traitlets_1733367359838/work
+typing-inspection @ file:///C:/Users/dev-admin/buildout/croot/typing-inspection_1761942581967/work
+typing_extensions @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_typing_extensions_1756220668/work
+tzdata @ file:///croot/python-tzdata_1746123641790/work
+urllib3==2.6.2
+vertexai==1.71.1
+wcwidth @ file:///home/conda/feedstock_root/build_artifacts/wcwidth_1758622279606/work
